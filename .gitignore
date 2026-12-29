@@ -1,0 +1,16 @@
+# Arduino / ESP32 build output
+build/
+*.bin
+*.elf
+*.map
+
+# Local credentials (none are needed by the current examples)
+secrets.h
+arduino_secrets.h
+.env
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
