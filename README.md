@@ -48,7 +48,7 @@ order; none of them depends on another sketch.
 | --- | --- | --- |
 | [01_serial_test](examples/01_serial_test/01_serial_test.ino) | Prints `ESP32 is running!` every second | Worked |
 | [02_board_info](examples/02_board_info/02_board_info.ino) | Prints chip, CPU, flash and PSRAM details | Worked; values are in the table above |
-| [03_display_test](examples/03_display_test/03_display_test.ino) | Shows `Hello ESP32!` on the LCD | In my original test, a personalized greeting appeared on the LCD. This version has only been compiled |
+| [03_display_test](examples/03_display_test/03_display_test.ino) | Shows `Hello ESP32!` on the LCD | Worked; `Hello ESP32!` appeared on the LCD |
 | [04_wifi_scan](examples/04_wifi_scan/04_wifi_scan.ino) | Lists 2.4 GHz networks and RSSI, no password needed | Worked |
 | [05_boot_button](examples/05_boot_button/05_boot_button.ino) | Prints BOOT presses and releases | Worked repeatedly |
 | [06_ble_scan](examples/06_ble_scan/06_ble_scan.ino) | Counts nearby BLE devices and prints RSSI only | Found three devices on repeated scans |

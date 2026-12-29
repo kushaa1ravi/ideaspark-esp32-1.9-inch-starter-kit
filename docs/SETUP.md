@@ -60,8 +60,8 @@ PSRAM: 0 bytes
 2. Choose **Install all** for the dependencies.
 3. Upload [03_display_test](../examples/03_display_test/03_display_test.ino).
 
-It should show white `Hello ESP32!` text on a black screen in landscape. I ran the same
-code with a different greeting.
+It should show white `Hello ESP32!` text on a black screen in landscape, as it did on my
+board.
 
 The library versions from my Windows setup weren't recorded. The
 [test log](HARDWARE_TEST_LOG.md) has the versions used for the Linux compile checks.

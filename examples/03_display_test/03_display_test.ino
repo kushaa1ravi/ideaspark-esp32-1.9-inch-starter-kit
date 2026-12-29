@@ -1,4 +1,4 @@
-// Only the greeting differs from the version I ran on the board.
+// Needs the Adafruit ST7735 and ST7789 Library.
 #include <Adafruit_GFX.h>
 #include <Adafruit_ST7789.h>
 // CS, DC, MOSI, SCLK, RESET

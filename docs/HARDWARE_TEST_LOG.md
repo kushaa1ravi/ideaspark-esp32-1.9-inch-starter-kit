@@ -2,9 +2,10 @@
 
 ## My board tests on Windows
 
-I ran all six sketch tests on one ESP3219LCDSP board on December 29, 2026 (IST). Five
-were the exact sketches in this repository. The LCD test used the same code with a
-different greeting.
+I ran all six repository sketches on one ESP3219LCDSP board on December 29, 2026 (IST),
+and all six worked. I first tested the LCD with a different greeting, then downloaded the
+`Hello ESP32!` sketch from GitHub and ran that too. Only its opening comment has changed
+since.
 
 | Item | Used |
 | --- | --- |
@@ -21,7 +22,8 @@ different greeting.
 | USB-A to USB-C cable | Worked immediately |
 | Standard Blink | Didn't compile: `LED_BUILTIN` undefined |
 | Serial | Uploaded; printed `ESP32 is running!` once per second |
-| LCD | Uploaded; a personalized greeting appeared on the LCD |
+| LCD, first test | Uploaded; a personalized greeting appeared on the LCD |
+| LCD, `03_display_test` from GitHub | Uploaded; `Hello ESP32!` appeared on the LCD |
 | Wi-Fi scan | Uploaded; found 2.4 GHz networks and printed RSSI values without connecting |
 
 I left the network names out of this log.
@@ -86,8 +88,8 @@ arduino-cli compile --clean --fqbn esp32:esp32:esp32 examples/06_ble_scan
 | 05_boot_button | 0 | 291237 bytes (22%) | 23208 bytes (7%) |
 | 06_ble_scan | 0 | 1088693 bytes (83%) | 42296 bytes (12%) |
 
-The display sketch compiled here is the public `Hello ESP32!` version. It hasn't been
-run on the board.
+The display sketch was recompiled after its opening comment changed, with the same
+result.
 
 These checks only show that the sketches build for the generic ESP32 Dev Module with its
 default options, which assume 4 MB of flash. The percentages are of those build limits.
